@@ -3,9 +3,7 @@
 
 **Sharif University of Technology (SUT)**  
 Department of Computer Engineering  
-Course: *Introduction to Bioinformatics*  
-Instructors: **Prof. Somayyeh Koohi** & **Prof. Ali Sharifi-Zarchi**
-
+Course: *Introduction to Bioinformatics* 
 ---
 
 ## 🧠 Project Overview
