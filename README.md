@@ -3,7 +3,7 @@
 
 **Sharif University of Technology (SUT)**  
 Department of Computer Engineering  
-Course: *Introduction to Bioinformatics* 
+Course: *An Introduction to Bioinformatics* 
 ---
 
 ## 🧠 Project Overview
